@@ -1,0 +1,30 @@
+.music-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.music-card {
+    background-color: #fffaf0;
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+    padding: 24px;
+    text-align: center;
+}
+
+.music-card h3 {
+    color: #173f73;
+}
+
+.music-card audio {
+    display: block;
+    width: 100%;
+    margin: 18px auto;
+}
+
+.music-card p {
+    margin: 8px 0;
+}

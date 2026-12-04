@@ -1,0 +1,36 @@
+
+h3 {
+    color: #173f73;
+    text-align: center;
+    font-size: 24px;
+}
+
+#gods, #heroes, #monsters {
+    text-align: center;
+    margin: 30px;
+    padding: 20px;
+}
+
+#gods img, #heroes img, #monsters img {
+    border: 3px solid #d4af37;
+    border-radius: 10px;
+    max-width: 100%;
+    height: auto;
+}
+@media (max-width: 600px) {
+    #gods, #heroes, #monsters {
+        margin: 10px;
+        padding: 10px;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+}
+nav {
+    background-color: #173f73;
+    padding: 18px;
+    text-align: center;
+    border-bottom:  solid #d4af37;
+}
